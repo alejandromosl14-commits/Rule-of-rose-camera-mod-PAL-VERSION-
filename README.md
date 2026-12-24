@@ -26,6 +26,7 @@ Cámara al hombro y primera persona para **Rule of Rose** (PS2) en PCSX2.
 No funciona con las versiones de Estados Unidos ni de Japón.
 
 ## Instalación
+[Uploading SLES-54218_52585249.zip…]()
 
 1. Guarda tu partida en la tarjeta de memoria.
 2. Copia `SLES-54218_52585249.pnach` en la carpeta de trucos de PCSX2
