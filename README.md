@@ -48,7 +48,7 @@ No funciona con las versiones de Estados Unidos ni de Japón.
 Al soltar la palanca, la cámara se queda donde la dejaste y vuelve a seguir
 a Jennifer cuando ella camina.
 
-## Limitaciones conocidas
+## Limitaciones conocidas (algunas se estan trabajando)
 
 - La cámara no detecta paredes: puede atravesarlas y mostrar zonas sin dibujar.
 - Después de una cinemática o de cargar partida, la cámara puede quedarse en
